@@ -6,7 +6,7 @@ An exploratory data analysis of 25 years of workforce dynamics across major tech
 
 ## 🖥️ Dashboard Preview
 
-> [Dashboard Demo](assets/dashboard_demo.mp4)
+> ![Dashboard Demo](assets/dashboard_demo.mp4)
 
 ---
 
